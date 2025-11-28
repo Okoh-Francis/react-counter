@@ -1,0 +1,23 @@
+.Counter{
+    color: white;
+    display: grid;
+    align-content: center;
+    justify-content: center;
+        gap: 25px;
+}
+h2{
+    text-align: center;
+}
+button{
+    border-radius: 7px;
+    padding: 10px;
+    background-color: red;
+    cursor: pointer;
+    color: white ;
+    width: 130%;
+    border: none;
+    margin: auto;
+}
+h1{
+    text-align: center;
+}
